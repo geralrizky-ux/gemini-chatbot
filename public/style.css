@@ -1,0 +1,118 @@
+:root {
+  --primary-color: #ff69b4; /* Hot Pink */
+  --secondary-color: #fce4ec;
+  --bg-color: #fff5f8;
+  --text-color: #4a4a4a;
+  --message-user-bg: #ffc1e3;
+  --message-bot-bg: #ffffff;
+  --border-color: #f8bbd0;
+  --input-bg: #ffffff;
+}
+
+[data-theme="dark"] {
+  --bg-color: #2d1b24;
+  --text-color: #ffe4e1;
+  --message-user-bg: #880e4f;
+  --message-bot-bg: #4a1c2c;
+  --border-color: #56303d;
+  --input-bg: #3d232d;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.3s ease;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-color);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  border: 2px solid var(--border-color);
+}
+
+header {
+  padding: 1rem;
+  background: var(--primary-color);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 { margin: 0; font-size: 1.2rem; }
+
+.toggle-btn {
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 5px;
+  line-height: 1;
+}
+
+.chat-box {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 80%;
+  line-height: 1.5;
+  white-space: pre-wrap; /* Penting untuk format teks */
+}
+
+.user {
+  align-self: flex-end;
+  background-color: var(--message-user-bg);
+  border-bottom-right-radius: 2px;
+}
+
+.bot {
+  align-self: flex-start;
+  background-color: var(--message-bot-bg);
+  border-bottom-left-radius: 2px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+#chat-form {
+  padding: 1rem;
+  display: flex;
+  gap: 10px;
+  background: var(--input-bg);
+}
+
+#user-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 25px;
+  outline: none;
+}
+
+button[type="submit"] {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+}
